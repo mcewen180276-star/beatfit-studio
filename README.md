@@ -1,0 +1,4 @@
+# BeatFit Studio V1
+Upload the contents of this folder to a new GitHub repository. Open Actions > Build Android APK > Run workflow (or use the automatic push build). Download the BeatFit-Studio artifact, unzip it and install the APK. This is source code, not a precompiled APK. No Android SDK is available in the creation environment; compilation and device testing are pending.
+
+Import local audio, estimate tempo from decoded PCM energy changes, manually set the first downbeat, generate editable 32-count blocks using energy and exercise templates, calculate rep timings, play/seek/loop, change speed, save one notes draft and share text. Tempo is heuristic and can be half/double or wrong; phrase boundaries are a count grid, not detected verse/chorus. No cloud, Gemini, casting, PDF, batch library or class builder in this prototype. Use light loads and verify all choreography.
